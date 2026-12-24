@@ -59,7 +59,7 @@ int main(void) {
 
 **Databases**
 
-<img src="https://skillicons.dev/icons?i=mongodb" alt="MongoDB" /> <img src="https://img.shields.io/badge/Neon-E11D48?style=for-the-badge&logo=neon&logoColor=white" height="48" alt="Neon" />
+<img src="https://skillicons.dev/icons?i=mongodb" alt="MongoDB" />
 
 ## 📬 Connect
 
