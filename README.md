@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:2c5364&height=200&section=header&text=Torsumethkk51&fontSize=70&fontColor=ffffff&animation=fadeIn" width="100%" alt="Torsumethkk51" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:2c5364&height=200&section=header&text=Sumeth&fontSize=70&fontColor=ffffff&animation=fadeIn" width="100%" alt="Sumeth" />
 
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1000&color=00E699&center=true&vCenter=true&width=600&lines=Computer+Engineering+Student+%40+KMUTT;Low-Level+Programming+with+C;Training+my+logic%2C+one+bug+at+a+time" alt="Typing intro" />
 
@@ -31,6 +31,10 @@ int main(void) {
     return 0;
 }
 ```
+
+<div align="center">
+<img src="./terminal.svg" width="100%" alt="Output: Hi, I'm Sumeth. Year 1 @ KMUTT, Computer Engineering (International Program). Focus: Low-level programming in C" />
+</div>
 
 ## 🔍 Now
 
