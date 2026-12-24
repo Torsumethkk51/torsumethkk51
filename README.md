@@ -2,7 +2,7 @@
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:9f1239,50:e11d48,100:fb7185&height=200&section=header&text=Torsumethkk51&fontSize=70&fontColor=ffffff&animation=fadeIn" width="100%" alt="Torsumethkk51" />
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1000&color=F43F5E&center=true&vCenter=true&width=600&lines=Computer+Engineering+Student+%40+KMUTT;Low-Level+Programming+with+C;Training+my+logic%2C+one+bug+at+a+time" alt="Typing intro" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1000&color=F43F5E&center=true&vCenter=true&width=600&lines=Computer+Engineering+Student+%40+KMUTT;Low-Level+Programming+with+C;Solving +problems,+one+byte+at+a+time" alt="Typing intro" />
 
 </div>
 
