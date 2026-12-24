@@ -1,8 +1,8 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:2c5364&height=200&section=header&text=Sumeth&fontSize=70&fontColor=ffffff&animation=fadeIn" width="100%" alt="Sumeth" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:9f1239,50:e11d48,100:fb7185&height=200&section=header&text=Sumeth&fontSize=70&fontColor=ffffff&animation=fadeIn" width="100%" alt="Sumeth" />
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1000&color=00E699&center=true&vCenter=true&width=600&lines=Computer+Engineering+Student+%40+KMUTT;Low-Level+Programming+with+C;Training+my+logic%2C+one+bug+at+a+time" alt="Typing intro" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1000&color=F43F5E&center=true&vCenter=true&width=600&lines=Computer+Engineering+Student+%40+KMUTT;Low-Level+Programming+with+C;Training+my+logic%2C+one+bug+at+a+time" alt="Typing intro" />
 
 </div>
 
@@ -59,10 +59,10 @@ int main(void) {
 
 **Databases**
 
-<img src="https://skillicons.dev/icons?i=mongodb" alt="MongoDB" /> <img src="https://img.shields.io/badge/Neon-00E699?style=for-the-badge&logo=neon&logoColor=black" height="48" alt="Neon" />
+<img src="https://skillicons.dev/icons?i=mongodb" alt="MongoDB" /> <img src="https://img.shields.io/badge/Neon-E11D48?style=for-the-badge&logo=neon&logoColor=white" height="48" alt="Neon" />
 
 ## 📬 Connect
 
 📧 [sumethkk.work@gmail.com](mailto:sumethkk.work@gmail.com)
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:2c5364,100:0f2027&height=100&section=footer" width="100%" alt="" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:fb7185,100:9f1239&height=100&section=footer" width="100%" alt="" />
